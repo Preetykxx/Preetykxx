@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a Software Engineer Graduate from IP University.<br>I have a storng background in Automation & Robotics.<br>I'm currently working on Data Analysis.<br>My goal is to become a ML engineer.
+I'm an Automation and Robotics Engineer Graduate from IP University.<br>I have a strong background in Robotics and Technology.
 
 
 ## 🌐 Socials:
